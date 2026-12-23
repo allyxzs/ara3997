@@ -1,0 +1,10 @@
+name: ara3997
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Money Talks Coach — hands-on coach for family money education with weekly challenges and progress tracking (ARA 3997, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3997:
+    main: src/main.cr
